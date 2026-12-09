@@ -12,7 +12,7 @@ gem 'rspec', '~> 3.0'
 
 gem 'rubocop', '~> 1.93'
 gem 'rubocop-rake', '~> 0.6'
-gem 'rubocop-rspec', '~> 3.10'
+gem 'rubocop-rspec', '~> 3.11'
 
 gem 'vcr', '~> 6.4'
 gem 'webmock', '~> 4.0'
