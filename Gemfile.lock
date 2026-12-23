@@ -16,7 +16,7 @@ GEM
       bigdecimal
       rexml
     diff-lcs (1.6.2)
-    erb (6.0.7)
+    erb (6.1.0)
     faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
@@ -122,7 +122,7 @@ PLATFORMS
 
 DEPENDENCIES
   data_nexus!
-  erb (~> 6.0)
+  erb (~> 6.1)
   irb
   public_suffix (< 8.0)
   rake (~> 13.4)
